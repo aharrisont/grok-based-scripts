@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 
 #Alex Taylor
+#June 7 2026
 """
 stock_moving_averages.py
 
